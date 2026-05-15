@@ -1,0 +1,27 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Database file (don't upload user data)
+users.db
+*.db
+*.sqlite3
+
+# Virtual environment
+venv/
+env/
+myenv/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
